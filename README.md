@@ -24,11 +24,12 @@ An IoT 4-channel smart relay controller built on the **ESP32** using C++ (Arduin
 > **Arduino IDE Tip:** Naming the sketch folder `firmware/` with `firmware.ino` allows you to open `firmware/firmware.ino` directly in the Arduino IDE without folder-name mismatch prompts.
 
 ```text
-esp32-sinricpro-4ch-relay/
+IoT-Based-Smart-Home-Automation-System/
 ├── firmware/
 │   ├── firmware.ino          # Main ESP32 firmware sketch
 │   └── secrets.example.h     # Template for Wi-Fi, API keys & Device IDs
 ├── docs/
+    └── circuitDiagram.png 
 │   └── .gitkeep              # Place your wiring-diagram.png & portal screenshots here
 ├── .gitignore                # Excludes secrets.h and build artifacts
 ├── LICENSE                   # MIT License
@@ -54,8 +55,8 @@ Before flashing the firmware, register your room and virtual switch devices on t
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Arnab-Pachal1234/esp32-sinricpro-4ch-relay.git
-   cd esp32-sinricpro-4ch-relay
+   git clone https://github.com/arpanpachal755-lab/IoT-Based-Smart-Home-Automation-System.git
+   cd IoT-Based-Smart-Home-Automation-System
    ```
 
 2. **Install Required Libraries**
