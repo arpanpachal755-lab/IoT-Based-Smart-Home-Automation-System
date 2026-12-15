@@ -54,7 +54,7 @@ Before flashing the firmware, register your room and virtual switch devices on t
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Arpan-Pachal1234/esp32-sinricpro-4ch-relay.git
+   git clone https://github.com/Arnab-Pachal1234/esp32-sinricpro-4ch-relay.git
    cd esp32-sinricpro-4ch-relay
    ```
 
